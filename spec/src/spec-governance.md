@@ -4,7 +4,7 @@
 
 Dependency update PRs from the trusted LapisMD App, Dependabot or Renovate MAY skip specification checks using the PR author rather than the rerun actor. Functional checks remain required. The shared `lapismd/dependency-automation` coordinator proposes published first-party npm updates with Changeset release intent where required; it does not merge, publish, sign or deploy. This CI policy changes no runtime or public contract in this chapter.
 
-Specification checks use the Deno-free registry spec-validator `^0.2.0`.
+Specification checks use the Deno-free registry spec-validator `^0.2.1`.
 The developer `spec:search` and `spec:index` commands expose its discovery ports.
 QMD is disabled in this repository; search reports the explicit `rg` fallback.
 Patched source-map tooling remains required.
@@ -15,6 +15,8 @@ advisory exceptions.
 Normal registry installation resolves the release dependency graph without a
 local package hook. The workspace lockfile and audit overrides map to this
 chapter, and only the required esbuild dependency build is allowed.
+Security recovery MUST replace obsolete override pins with patched releases,
+retain the full audit gate, and verify runtime inventory and archive preparation.
 
 CLI build tooling resolves Arborist 9 and npm-packlist 10 through registry
 semver ranges and the frozen pnpm lockfile. Those inventory libraries remain

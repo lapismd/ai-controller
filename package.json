@@ -77,11 +77,11 @@
     "@lapismd/agent-redaction": "^0.1.1",
     "@lapismd/ai-host": "^0.3.0",
     "ajv": "^8.20.0",
-    "ws": "^8.18.3",
+    "ws": "^8.23.2",
     "yaml": "^2.9.0"
   },
   "devDependencies": {
-    "@lapismd/spec-validator": "^0.2.0",
+    "@lapismd/spec-validator": "^0.2.1",
     "@npmcli/arborist": "^9.9.2",
     "@types/node": "^24.0.0",
     "@types/ws": "^8.18.1",
