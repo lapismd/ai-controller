@@ -37,6 +37,7 @@ export default defineConfig(tableRequirements(), {
     }),
     book: true,
     specFirst: {
+      dependencyUpdates: true,
       mode: "mapped",
       canonicalPattern: "^spec/src/(?:architecture|spec-governance)\\.md$",
       ignore: ["(^|/)node_modules/", "^dist/", "^spec/book/", "\\.test\\.ts$"],

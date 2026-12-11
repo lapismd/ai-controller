@@ -1,10 +1,16 @@
 # Specification governance
 
+Existing dependency version updates and lockfile refreshes MAY omit canonical
+edits for every author on PRs and main. Complete before/after content determines
+the exemption; implementation, scripts, identities and dependency scope changes
+retain mapped requirements. Functional, audit, packaging and release gates remain
+required. Manifests and lockfiles own current versions.
+
 <!-- dependency-automation-policy -->
 
 Dependency update PRs from the trusted LapisMD App, Dependabot or Renovate MAY skip specification checks using the PR author rather than the rerun actor. Functional checks remain required. The shared `lapismd/dependency-automation` coordinator proposes published first-party npm updates with Changeset release intent where required; it does not merge, publish, sign or deploy. This CI policy changes no runtime or public contract in this chapter.
 
-Specification checks use the Deno-free registry spec-validator `^0.2.1`.
+Specification checks use the Deno-free registry spec-validator `^0.2.2`.
 The developer `spec:search` and `spec:index` commands expose its discovery ports.
 QMD is disabled in this repository; search reports the explicit `rg` fallback.
 Patched source-map tooling remains required.
