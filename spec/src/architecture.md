@@ -1,6 +1,6 @@
 # Architecture
 
-CI audit recovery pins the patched transitive development/runtime packages required to clear the retained audit gate. Package-owned functional checks and publication gates remain required; no audit advisory is suppressed.
+CI audit recovery pins patched glob 14.0.6, minimatch 11.0.12 and tar 8.1.7, and refreshes the registry graph including ws 8.23.2. Package-owned functional checks, script-free runtime inventories and publication gates remain required; no audit advisory is suppressed.
 
 Version PR preparation MUST remain gated by `LAPIS_DEPENDENCY_VERSION_PR_ENABLED`.
 It MUST use a short-lived GitHub App token restricted to this repository with
